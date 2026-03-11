@@ -10,6 +10,7 @@ export const PROFILE = {
   handle:     'naveen',
   role:       'Software Engineer',
   tagline:    'Backend · ML · Systems',
+  email: "naveen[at]gmail[dot]com",
   education:  'M.Tech CSE @ IIT Bhubaneswar',
   location:   'India',
 
